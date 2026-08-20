@@ -1,0 +1,1 @@
+ALTER TABLE public.waivers ADD COLUMN occasion text NOT NULL DEFAULT 'General';
